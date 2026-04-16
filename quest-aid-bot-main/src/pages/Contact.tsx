@@ -33,7 +33,7 @@ export default function Contact() {
                 <Mail className="w-6 h-6 text-primary" />
               </div>
               <h3 className="font-bold mb-2">Email</h3>
-              <p className="text-sm text-muted-foreground">support@studybuddy.com</p>
+              <p className="text-sm text-muted-foreground">support@gradianauts.com</p>
             </Card>
 
             <Card className="p-6 text-center">

@@ -9,7 +9,7 @@ const plans = [
     name: "Free",
     price: "$0",
     period: "forever",
-    description: "Perfect for trying out StudyBuddy",
+    description: "Perfect for trying out Gradianauts",
     features: [
       "1 active study plan",
       "5 quizzes per month",

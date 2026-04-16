@@ -1,7 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 export const CTA = () => {
+  const navigate = useNavigate();
+
   return (
     <section className="py-20 lg:py-32">
       <div className="container mx-auto px-4">
@@ -23,11 +26,11 @@ export const CTA = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-              <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-full text-lg px-8 py-6 shadow-elegant group">
+              <Button size="lg" onClick={() => navigate("/create-plan")} className="bg-white text-primary hover:bg-white/90 rounded-full text-lg px-8 py-6 shadow-elegant group">
                 Get Started Free
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
-              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 rounded-full text-lg px-8 py-6">
+              <Button size="lg" variant="outline" onClick={() => navigate("/#how-it-works")} className="border-2 border-white text-white hover:bg-white/10 rounded-full text-lg px-8 py-6">
                 Watch Demo
               </Button>
             </div>

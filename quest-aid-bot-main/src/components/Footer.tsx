@@ -31,7 +31,7 @@ export const Footer = () => {
                 <Sparkles className="w-5 h-5 text-white" />
               </div>
               <span className="text-xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                StudyBuddy
+                Gradianauts
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
@@ -81,7 +81,7 @@ export const Footer = () => {
 
         <div className="pt-8 border-t border-border/40 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2025 StudyBuddy. All rights reserved.
+            © 2025 Gradianauts. All rights reserved.
           </p>
           <div className="flex gap-6">
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors">

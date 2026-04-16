@@ -9,7 +9,7 @@ export const HowItWorks = () => {
       number: "01",
       icon: Upload,
       title: "Upload Your Materials",
-      description: "Add your notes, past papers, and study topics. StudyBuddy extracts and organizes everything.",
+      description: "Add your notes, past papers, and study topics. Gradianauts extracts and organizes everything.",
     },
     {
       number: "02",
@@ -36,7 +36,7 @@ export const HowItWorks = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-4xl lg:text-5xl font-bold">
-            How <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">StudyBuddy</span> Works
+            How <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Gradianauts</span> Works
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             From upload to mastery in four simple steps

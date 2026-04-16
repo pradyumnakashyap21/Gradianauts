@@ -1,8 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Brain, Sparkles, Target } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import heroImage from "@/assets/hero-image.jpg";
 
 export const Hero = () => {
+  const navigate = useNavigate();
+
   return (
     <section className="relative overflow-hidden gradient-hero py-20 lg:py-32">
       <div className="container mx-auto px-4">
@@ -23,11 +26,11 @@ export const Hero = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="gradient-primary text-white rounded-full text-lg px-8 py-6 shadow-elegant hover:shadow-glow transition-smooth group">
+              <Button size="lg" onClick={() => navigate("/create-plan")} className="gradient-primary text-white rounded-full text-lg px-8 py-6 shadow-elegant hover:shadow-glow transition-smooth group">
                 Create Your Study Plan
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
-              <Button size="lg" variant="outline" className="rounded-full text-lg px-8 py-6 border-2">
+              <Button size="lg" variant="outline" onClick={() => navigate("/#how-it-works")} className="rounded-full text-lg px-8 py-6 border-2">
                 See How It Works
               </Button>
             </div>

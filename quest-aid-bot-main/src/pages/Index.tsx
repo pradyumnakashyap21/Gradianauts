@@ -146,13 +146,13 @@ export default function Index() {
           <div className="w-8 h-8 rounded bg-[#3B3BF9] flex items-center justify-center text-white">
             <BookOpen size={18} />
           </div>
-          StudyBuddy
+          Gradianauts
         </div>
         <div className="flex items-center gap-4">
-          <Link to="/auth" className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors hidden md:block">
-            Sign In
+          <Link to="/create-plan" className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors hidden md:block">
+            Create Plan
           </Link>
-          <Link to="/auth" className="text-sm font-medium bg-[#3B3BF9] text-white px-5 py-2.5 rounded-full hover:shadow-lg hover:shadow-[#3B3BF9]/30 transition-all active:scale-95 duration-300">
+          <Link to="/create-plan" className="text-sm font-medium bg-[#3B3BF9] text-white px-5 py-2.5 rounded-full hover:shadow-lg hover:shadow-[#3B3BF9]/30 transition-all active:scale-95 duration-300">
             Get Started
           </Link>
         </div>
@@ -191,7 +191,7 @@ export default function Index() {
             </p>
 
             <div ref={buttonsRef} className="flex flex-wrap gap-4 mt-2">
-              <Link to="/auth" className="flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#3B3BF9] text-white font-medium hover:shadow-xl hover:shadow-[#3B3BF9]/25 hover:-translate-y-1 transition-all duration-300">
+              <Link to="/create-plan" className="flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#3B3BF9] text-white font-medium hover:shadow-xl hover:shadow-[#3B3BF9]/25 hover:-translate-y-1 transition-all duration-300">
                 Create Your Study Plan <ArrowRight size={18} />
               </Link>
               <button className="px-6 py-3.5 rounded-full bg-white border border-gray-200 text-gray-900 font-medium hover:bg-gray-50 hover:-translate-y-1 transition-all duration-300 shadow-sm">
@@ -263,7 +263,7 @@ export default function Index() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-              How <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B3BF9] to-[#F97316]">StudyBuddy</span> Works
+              How <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B3BF9] to-[#F97316]">Gradianauts</span> Works
             </h2>
             <p className="text-xl text-gray-600">From upload to mastery in four simple steps.</p>
           </div>
@@ -332,11 +332,11 @@ export default function Index() {
               Ready to Transform Your Study Habits?
             </h2>
             <p className="text-xl text-blue-100 mb-10 max-w-2xl">
-              Join thousands of students who have upgraded their workflow with StudyBuddy's advanced AI toolset.
+              Join thousands of students who have upgraded their workflow with Gradianauts's advanced AI toolset.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 items-center">
-              <Link to="/auth" className="relative overflow-hidden group bg-white text-[#3B3BF9] font-bold px-8 py-4 rounded-full shadow-xl hover:shadow-white/20 hover:scale-105 transition-all duration-300">
+              <Link to="/create-plan" className="relative overflow-hidden group bg-white text-[#3B3BF9] font-bold px-8 py-4 rounded-full shadow-xl hover:shadow-white/20 hover:scale-105 transition-all duration-300">
                 <span className="relative z-10 flex items-center gap-2">Get Started Free <ArrowRight size={18} /></span>
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white to-transparent opacity-50 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 pointer-events-none" />
               </Link>
@@ -358,7 +358,7 @@ export default function Index() {
               <div className="w-8 h-8 rounded bg-[#3B3BF9] flex items-center justify-center text-white">
                 <BookOpen size={18} />
               </div>
-              StudyBuddy
+              Gradianauts
             </div>
             <p className="text-gray-500 mb-6 font-medium leading-relaxed">
               AI-powered document intelligence and studying platform designed for mastery.
@@ -404,7 +404,7 @@ export default function Index() {
         </div>
 
         <div className="max-w-7xl mx-auto pt-8 border-t border-gray-200 text-center text-gray-400 font-medium text-sm">
-          © 2025 StudyBuddy. All rights reserved.
+          © 2025 Gradianauts. All rights reserved.
         </div>
       </footer>
     </div>

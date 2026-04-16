@@ -2,7 +2,6 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
 from app import crud, schemas, models
 from app.database import get_db
-from app.auth import get_current_user
 from app.services import gemini_service, google_search_service, youtube_service
 from typing import List
 from datetime import date
@@ -15,11 +14,10 @@ router = APIRouter(
 @router.post("/", response_model=schemas.StudyPlan, status_code=status.HTTP_201_CREATED)
 async def create_new_study_plan(
     plan: schemas.StudyPlanCreate,
-    db: AsyncSession = Depends(get_db),
-    current_user: models.User = Depends(get_current_user)
+    db: AsyncSession = Depends(get_db)
 ):
     """
-    Create a new study plan for the authenticated user.
+    Create a new study plan.
     This generates the full daily schedule using AI based on topics and notes.
     """
     try:
@@ -41,7 +39,7 @@ async def create_new_study_plan(
             raise HTTPException(status_code=500, detail="Failed to generate study plan from AI")
             
         # 3. Save the plan and all its sessions to the database
-        db_plan = await crud.create_study_plan(db, plan, generated_sessions, user_id=current_user.id)
+        db_plan = await crud.create_study_plan(db, plan, generated_sessions)
         return db_plan
         
     except Exception as e:
@@ -49,26 +47,23 @@ async def create_new_study_plan(
 
 @router.get("/", response_model=List[schemas.StudyPlan])
 async def get_all_study_plans(
-    db: AsyncSession = Depends(get_db),
-    current_user: models.User = Depends(get_current_user)
+    db: AsyncSession = Depends(get_db)
 ):
     """
-    Retrieve all study plans for the authenticated user.
+    Retrieve all study plans.
     """
-    return await crud.get_all_plans(db, user_id=current_user.id)
+    return await crud.get_all_plans(db)
 
 
 @router.get("/{plan_id}", response_model=schemas.StudyPlan)
 async def get_study_plan_details(
     plan_id: int,
-    db: AsyncSession = Depends(get_db),
-    current_user: models.User = Depends(get_current_user)
+    db: AsyncSession = Depends(get_db)
 ):
     """
     Retrieve a specific study plan and all its associated daily sessions.
-    Only the plan owner can access it.
     """
-    db_plan = await crud.get_plan(db, plan_id, user_id=current_user.id)
+    db_plan = await crud.get_plan(db, plan_id)
     if db_plan is None:
         raise HTTPException(status_code=404, detail="Study plan not found")
     return db_plan
@@ -77,8 +72,7 @@ async def get_study_plan_details(
 async def get_session_content_for_date(
     plan_id: int,
     date_str: str,
-    db: AsyncSession = Depends(get_db),
-    current_user: models.User = Depends(get_current_user)
+    db: AsyncSession = Depends(get_db)
 ):
     """
     Get all content for a specific day's study session.
@@ -99,7 +93,7 @@ async def get_session_content_for_date(
     if session is None:
         raise HTTPException(status_code=404, detail=f"No study session found for date: {date_str}")
     
-    plan = await crud.get_plan(db, plan_id, user_id=current_user.id)
+    plan = await crud.get_plan(db, plan_id)
     if plan is None:
          raise HTTPException(status_code=404, detail="Parent study plan not found.")
 

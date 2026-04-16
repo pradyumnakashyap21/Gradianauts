@@ -16,14 +16,14 @@ export default function Terms() {
             <section>
               <h2 className="text-2xl font-bold mb-3">1. Acceptance of Terms</h2>
               <p className="text-muted-foreground leading-relaxed">
-                By accessing and using StudyBuddy, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our service.
+                By accessing and using Gradianauts, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our service.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-bold mb-3">2. Use of Service</h2>
               <p className="text-muted-foreground leading-relaxed mb-2">
-                You agree to use StudyBuddy only for lawful purposes and in accordance with these terms. You agree not to:
+                You agree to use Gradianauts only for lawful purposes and in accordance with these terms. You agree not to:
               </p>
               <ul className="list-disc list-inside text-muted-foreground space-y-1 ml-4">
                 <li>Share your account credentials with others</li>
@@ -44,7 +44,7 @@ export default function Terms() {
             <section>
               <h2 className="text-2xl font-bold mb-3">4. Intellectual Property</h2>
               <p className="text-muted-foreground leading-relaxed">
-                The StudyBuddy platform, including its original content, features, and functionality, is owned by StudyBuddy and is protected by international copyright, trademark, and other intellectual property laws. You retain ownership of materials you upload, but grant us a license to process them for service delivery.
+                The Gradianauts platform, including its original content, features, and functionality, is owned by Gradianauts and is protected by international copyright, trademark, and other intellectual property laws. You retain ownership of materials you upload, but grant us a license to process them for service delivery.
               </p>
             </section>
 
@@ -58,14 +58,14 @@ export default function Terms() {
             <section>
               <h2 className="text-2xl font-bold mb-3">6. AI-Generated Content</h2>
               <p className="text-muted-foreground leading-relaxed">
-                StudyBuddy uses AI to generate study plans, quizzes, and explanations. While we strive for accuracy, AI-generated content may contain errors. Users should verify important information from authoritative sources. We are not liable for any damages resulting from reliance on AI-generated content.
+                Gradianauts uses AI to generate study plans, quizzes, and explanations. While we strive for accuracy, AI-generated content may contain errors. Users should verify important information from authoritative sources. We are not liable for any damages resulting from reliance on AI-generated content.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-bold mb-3">7. Limitation of Liability</h2>
               <p className="text-muted-foreground leading-relaxed">
-                StudyBuddy is provided "as is" without warranties of any kind. We shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use or inability to use the service.
+                Gradianauts is provided "as is" without warranties of any kind. We shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use or inability to use the service.
               </p>
             </section>
 
@@ -93,7 +93,7 @@ export default function Terms() {
             <section>
               <h2 className="text-2xl font-bold mb-3">11. Contact Information</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Questions about these Terms of Service should be sent to legal@studybuddy.com
+                Questions about these Terms of Service should be sent to legal@gradianauts.com
               </p>
             </section>
           </Card>

@@ -79,7 +79,7 @@ export default function Privacy() {
             <section>
               <h2 className="text-2xl font-bold mb-3">8. Contact Us</h2>
               <p className="text-muted-foreground leading-relaxed">
-                If you have questions about this privacy policy or how we handle your data, please contact us at privacy@studybuddy.com or visit our Contact page.
+                If you have questions about this privacy policy or how we handle your data, please contact us at privacy@gradianauts.com or visit our Contact page.
               </p>
             </section>
           </Card>

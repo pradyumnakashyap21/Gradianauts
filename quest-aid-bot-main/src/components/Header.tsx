@@ -31,7 +31,7 @@ export const Header = ({ user }: HeaderProps) => {
             <Sparkles className="w-5 h-5 text-white" />
           </div>
           <span className="text-xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            StudyBuddy
+            Gradianauts
           </span>
         </Link>
 
@@ -74,12 +74,12 @@ export const Header = ({ user }: HeaderProps) => {
           </div>
         ) : (
           <div className="flex items-center gap-3">
-            <Link to="/auth">
+            <Link to="/create-plan">
               <Button variant="ghost" className="hidden sm:inline-flex">
-                Sign In
+                Create Plan
               </Button>
             </Link>
-            <Link to="/auth">
+            <Link to="/create-plan">
               <Button className="gradient-primary text-white rounded-full hover:shadow-glow transition-smooth">
                 Get Started
               </Button>

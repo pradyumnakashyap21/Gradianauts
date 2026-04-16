@@ -39,7 +39,7 @@ export default function CreatePlan() {
       return;
     }
     if (currentStep === 2 && formData.topics.length === 0) {
-      toast.error("Please add at least one topic");
+      toast.error("Please add at least one topic by typing and pressing Enter");
       return;
     }
     if (currentStep < 4) {

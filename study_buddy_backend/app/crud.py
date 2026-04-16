@@ -76,7 +76,7 @@ async def revoke_all_user_tokens(db: AsyncSession, user_id: int) -> None:
 
 # --- StudyPlan CRUD ---
 
-async def create_study_plan(db: AsyncSession, plan: schemas.StudyPlanCreate, generated_sessions: List[Dict[str, Any]], user_id: int) -> models.StudyPlan:
+async def create_study_plan(db: AsyncSession, plan: schemas.StudyPlanCreate, generated_sessions: List[Dict[str, Any]], user_id: int = 1) -> models.StudyPlan:
     # Create the main plan
     db_plan = models.StudyPlan(
         user_id=user_id,
@@ -104,7 +104,7 @@ async def create_study_plan(db: AsyncSession, plan: schemas.StudyPlanCreate, gen
     await db.refresh(db_plan, ["daily_sessions"]) # Refresh to load the sessions
     return db_plan
 
-async def get_plan(db: AsyncSession, plan_id: int, user_id: int) -> Optional[models.StudyPlan]:
+async def get_plan(db: AsyncSession, plan_id: int, user_id: int = 1) -> Optional[models.StudyPlan]:
     result = await db.execute(
         select(models.StudyPlan)
         .where(models.StudyPlan.id == plan_id)
@@ -131,7 +131,7 @@ async def update_daily_session_content(db: AsyncSession, session: models.DailySe
     await db.refresh(session)
     return session
 
-async def get_all_plans(db: AsyncSession, user_id: int) -> List[models.StudyPlan]:
+async def get_all_plans(db: AsyncSession, user_id: int = 1) -> List[models.StudyPlan]:
     result = await db.execute(
         select(models.StudyPlan)
         .where(models.StudyPlan.user_id == user_id)
